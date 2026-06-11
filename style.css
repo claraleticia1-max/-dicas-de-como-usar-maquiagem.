@@ -1,0 +1,40 @@
+body
+{
+background-color: lightpink; 
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+H1 {
+color: darkmagenta;/*color do meu h1*/
+text-align: center; /* centralizar o titulo*/
+}
+h2 {
+color: rgb(129, 87, 129);
+}
+
+p { color: steelblue;
+font-size: 16px; /*tamanho da fonte*/
+width: 03; /* largura do parágrafo*/
+margin: 03% auto;
+padding: 0cap;
+}
+
+ul {
+color: rgb(255, 22, 14);
+
+}
+
+ol{ color: darkslateblue;
+
+
+}
+
+img {
+height: auto; /* mantenha a proporção de imagem*/
+width: 35%; /* defina largura*/
+max-width: 400%; /* limitar tamanho máximo*/
+margin: 0%; /*centralizar imagem*/
+border-radius: 10%; /*bordas arrendodada*/
+display: block; /* permite centralização*/
+
+}
